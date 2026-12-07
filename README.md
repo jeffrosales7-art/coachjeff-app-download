@@ -15,7 +15,13 @@ When a new version comes out, install it the same way. Your progress is saved in
 
 ## iPhone: open the web version
 
-Apple only installs apps from the App Store, so iPhone users use the web version for now. The iPhone link will be added here shortly.
+Apple only installs apps from the App Store, so iPhone users use the web version for now:
+
+1. On your iPhone, open **https://coachjeff-eca.expo.app** in **Safari**.
+2. Tap the **Share** button, then **Add to Home Screen**, so it opens like an app.
+3. Tap **Get started, it's free** and create your account.
+
+Reminders don't work in the web version; everything else does. The iPhone app comes later through Apple's TestFlight.
 
 ## Your privacy
 
